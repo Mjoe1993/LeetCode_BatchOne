@@ -1,36 +1,31 @@
-﻿namespace LeetCode_BatchOne
+﻿using LeetCode_BatchOne.Solutions;
+using System;
+
+namespace LeetCode_BatchOne
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            /*
-            LeetCode 1
-            Example 1:
+            //LeetCode1
+            TwoSumProblem twoSumProblem = new TwoSumProblem();
+            int[] arrayInput = { 3, 3 };
+            int target = 6;
+            int[] outputLeetCode1 = twoSumProblem.TwoSum(arrayInput, target);
+            foreach (var x in outputLeetCode1)
+            {
+                Console.WriteLine(x.ToString());
+            }
 
-            Input: nums = [2,7,11,15], target = 9
-            Output: [0,1]
-            Explanation: Because nums[0] + nums[1] == 9, we return [0, 1].
-            Example 2:
-            Input: nums = [3,2,4], target = 6
-            Output: [1,2]
-            Example 3:
-            Input: nums = [3,3], target = 6
-            Output: [0,1]
-            */
+            Console.WriteLine("LeetCode1 Done");
+            //LeetCode3
 
-            /*
-            LeetCode 2
-            Example 1:
-            Input: l1 = [2,4,3], l2 = [5,6,4]
-            Output: [7,0,8]
-            Explanation: 342 + 465 = 807.
+            LongestSubstringProblem longestSubstringProblem = new LongestSubstringProblem();
 
-            Example 2:
-            Input: l1 = [0], l2 = [0]
-            Output: [0]
-            */
+            int outputLeetCode3 = longestSubstringProblem.LengthOfLongestSubstring("dvdf");
 
+            Console.WriteLine(outputLeetCode3);
+            Console.WriteLine("LeetCode3 Done");
 
 
 
