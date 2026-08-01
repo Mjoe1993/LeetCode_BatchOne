@@ -46,8 +46,14 @@
     <Compile Include="LeetCodeProblems.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Solutions\LongestPalindromeSubString.cs" />
     <Compile Include="Solutions\LongestSubstringProblem.cs" />
+    <Compile Include="Solutions\MedianTwoSortedArrays.cs" />
+    <Compile Include="Solutions\PalindromeNumber.cs" />
+    <Compile Include="Solutions\ReverseInteger.cs" />
+    <Compile Include="Solutions\StringToInteger.cs" />
     <Compile Include="Solutions\TwoSumProblem.cs" />
+    <Compile Include="Solutions\ZigZagConversion.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />

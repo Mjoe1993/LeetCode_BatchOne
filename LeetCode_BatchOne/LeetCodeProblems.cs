@@ -64,7 +64,7 @@
         */
 
         /*
-        LeetCode 5 Median of Two Sorted Arrays
+        LeetCode 5 Longest Palindromic Substring
         Example 1:
         Input: s = "babad"
         Output: "bab"
